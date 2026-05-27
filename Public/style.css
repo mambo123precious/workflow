@@ -1,0 +1,180 @@
+/* public/style.css */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f4f9;
+    margin: 0;
+    padding: 0;
+}
+
+/* Auth Styles */
+#auth-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.form-box {
+    background: white;
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    width: 300px;
+    text-align: center;
+}
+
+.form-box input {
+    width: 90%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+.form-box button {
+    width: 100%;
+    padding: 10px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.form-box button:hover {
+    background-color: #0056b3;
+}
+
+#toggle-auth {
+    color: #007bff;
+    cursor: pointer;    margin-top: 10px;
+    font-size: 0.9em;
+}
+
+/* Dashboard Styles */
+header {
+    background-color: #333;
+    color: white;
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header button {
+    background-color: #dc3545;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+main {
+    padding: 2rem;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.add-task-section {
+    background: white;
+    padding: 1.5rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+    margin-bottom: 2rem;
+}
+
+.add-task-section input, .add-task-section textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+.add-task-section button {
+    background-color: #28a745;
+    color: white;
+    border: none;    padding: 10px 20px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+/* Task Card Styles */
+.task-card {
+    background: white;
+    border-left: 5px solid #007bff;
+    padding: 1rem;
+    margin-bottom: 1rem;
+    border-radius: 4px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+    position: relative;
+}
+
+.task-card.completed {
+    border-left-color: #28a745;
+    opacity: 0.7;
+}
+
+.task-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.task-actions button {
+    margin-left: 5px;
+    padding: 5px 10px;
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+    font-size: 0.8em;
+}
+
+.btn-edit { background-color: #ffc107; color: #333; }
+.btn-delete { background-color: #dc3545; color: white; }
+.btn-complete { background-color: #28a745; color: white; }
+
+.countdown {
+    font-weight: bold;
+    color: #d9534f;
+    margin-top: 5px;
+}
+
+
+/* Mobile Responsiveness */
+@media (max-width: 768px) {
+  .form-box {
+    width: 90%;
+    padding: 1.5rem;
+  }
+  
+  main {
+    padding: 1rem;
+  }
+  
+  /* Prevents iOS zoom on focus */
+  .add-task-section input, 
+  .add-task-section textarea {
+    font-size: 16px;
+  }
+  
+  .task-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+  
+  .task-actions {
+    width: 100%;
+    display: flex;
+    gap: 8px;
+  }
+  
+  .task-actions button {
+    flex: 1;
+    padding: 10px;
+    font-size: 14px;
+  }
+}

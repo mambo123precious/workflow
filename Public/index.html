@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task Manager System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Authentication Section -->
+    <div id="auth-container">
+        <div class="form-box">
+            <h2 id="form-title">Login</h2>
+            <input type="text" id="username" placeholder="Username">
+            <input type="password" id="password" placeholder="Password">
+            <input type="email" id="email" placeholder="Email (for registration)" style="display:none;">
+            <button id="action-btn" onclick="handleAuth()">Login</button>
+            <p id="toggle-auth" onclick="toggleAuthMode()">Don't have an account? Register</p>
+            <p id="auth-message"></p>
+        </div>
+    </div>
+
+    <!-- Dashboard Section -->
+    <div id="dashboard-container" style="display:none;">
+        <header>
+            <h1>Welcome, <span id="user-display"></span></h1>
+            <button onclick="logout()">Logout</button>
+        </header>
+
+        <main>
+            <!-- Add Task Form -->
+            <section class="add-task-section">
+                <h3>Add New Task</h3>
+                <input type="text" id="task-title" placeholder="Task Title">
+                <textarea id="task-desc" placeholder="Description"></textarea>
+                <input type="datetime-local" id="task-deadline">
+                <button onclick="addTask()">Create Task</button>
+            </section>
+
+            <!-- Task List -->
+            <section class="task-list-section">
+                <h3>Your Tasks</h3>
+                <div id="tasks-container">
+                    <!-- Tasks will be injected here by JS -->
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- Alarm Audio -->
+    <audio id="alarm-sound" src="https://actions.google.com/sounds/v1/alarms/beep_short.ogg" preload="auto"></audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
