@@ -1,7 +1,7 @@
 /* public/style.css */
 body {
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    background-color: #f4f4f9;
+    background-color: #03035ae1;
     margin: 0;
     padding: 0;
 }
@@ -11,9 +11,27 @@ body {
     display: flex;
     justify-content: center;
     align-items: center;
+    background: #0e0449;
     height: 100vh;
 }
+.auth-title{
+    padding: 1px;
+    margin: 0;
+    align-items: start;
+    justify-content: left;
+}
+.wel{
+    align-items: start;
+    color: rgb(75, 158, 231);
+    font-size: 35px;
+    text-align: left;
+}
 
+.auth-wel{
+    text-align: left;
+    font-size: 18px;
+    color: #03545f;
+}
 .form-box {
     background: white;
     padding: 2rem;
@@ -34,7 +52,7 @@ body {
 .form-box button {
     width: 100%;
     padding: 10px;
-    background-color: #007bff;
+    background-color: #007bffcb;
     color: white;
     border: none;
     border-radius: 4px;
@@ -53,7 +71,7 @@ body {
 
 /* Dashboard Styles */
 header {
-    background-color: #333;
+    background-color: #6a0de4;
     color: white;
     padding: 1rem 2rem;
     display: flex;
@@ -62,7 +80,7 @@ header {
 }
 
 header button {
-    background-color: #dc3545;
+    background-color: #1f0205;
     color: white;
     border: none;
     padding: 8px 16px;
@@ -74,10 +92,12 @@ main {
     padding: 2rem;
     max-width: 800px;
     margin: 0 auto;
+    color: #0056b3;
 }
 
 .add-task-section {
     background: white;
+    color: #0056b3;
     padding: 1.5rem;
     border-radius: 8px;
     box-shadow: 0 2px 4px rgba(0,0,0,0.05);
@@ -94,7 +114,7 @@ main {
 }
 
 .add-task-section button {
-    background-color: #28a745;
+    background-color: #3c8df7c7;
     color: white;
     border: none;    padding: 10px 20px;
     border-radius: 4px;
@@ -102,6 +122,11 @@ main {
 }
 
 /* Task Card Styles */
+#tasks-container{
+    color: gray;
+    font-size: 14px;
+}
+
 .task-card {
     background: white;
     border-left: 5px solid #007bff;
@@ -113,7 +138,7 @@ main {
 }
 
 .task-card.completed {
-    border-left-color: #28a745;
+    border-left-color: #27df51d5;
     opacity: 0.7;
 }
 
