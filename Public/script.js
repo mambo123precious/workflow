@@ -8,8 +8,11 @@ let countdownIntervals = {}; // Store intervals to clear them later
 
 function toggleAuthMode() {
     isRegistering = !isRegistering;
-    document.getElementById('form-title').innerText = isRegistering ? 'Register' : 'Login';
-    document.getElementById('action-btn').innerText = isRegistering ? 'Register' : 'Login';
+    // document.getElementById('form-title').innerText = isRegistering ? 'Register' : 'Login';
+    // document.getElementById('action-btn').innerText = isRegistering ? 'Register' : 'Login';
+    document.getElementById('welcome-subtitle').innerText = isRegistering 
+    ? 'Start managing your tasks'
+    : 'Sign in to your task board';
     document.getElementById('email').style.display = isRegistering ? 'block' : 'none';
     document.getElementById('toggle-auth').innerText = isRegistering 
         ? 'Already have an account? Login' 
